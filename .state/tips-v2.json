@@ -21121,10 +21121,12 @@
       "stake_points": 25.0,
       "each_way_terms": null,
       "alert_status": "sent",
-      "last_seen_at": "2026-12-01T02:43:06+02:00",
+      "last_seen_at": "2026-12-01T18:41:23+02:00",
       "alert_attempt_at": "2026-12-01T02:43:08+02:00",
       "alert_sent_at": "2026-12-01T02:43:10+02:00",
-      "telegram_message_id": 471
+      "telegram_message_id": 471,
+      "odds_olbg_latest": 13.0,
+      "odds_olbg_latest_at": "2026-12-01T18:41:23+02:00"
     },
     "b2c8bf7d63be57ad880a13cca6dc0b815d5ecbb529d03327df504b690643fda5": {
       "id": "b2c8bf7d63be57ad880a13cca6dc0b815d5ecbb529d03327df504b690643fda5",
@@ -21151,10 +21153,12 @@
       "stake_points": 25.0,
       "each_way_terms": null,
       "alert_status": "sent",
-      "last_seen_at": "2026-12-01T02:43:06+02:00",
+      "last_seen_at": "2026-12-01T18:41:23+02:00",
       "alert_attempt_at": "2026-12-01T02:43:12+02:00",
       "alert_sent_at": "2026-12-01T02:43:15+02:00",
-      "telegram_message_id": 472
+      "telegram_message_id": 472,
+      "odds_olbg_latest": 11.0,
+      "odds_olbg_latest_at": "2026-12-01T18:41:23+02:00"
     },
     "3ece7ab6e4fe680747062f7892d9a40c73d59476613b5b3fc930b0f4656c9060": {
       "id": "3ece7ab6e4fe680747062f7892d9a40c73d59476613b5b3fc930b0f4656c9060",
@@ -21181,10 +21185,12 @@
       "stake_points": 25.0,
       "each_way_terms": null,
       "alert_status": "sent",
-      "last_seen_at": "2026-12-01T02:43:06+02:00",
+      "last_seen_at": "2026-12-01T18:41:23+02:00",
       "alert_attempt_at": "2026-12-01T02:43:17+02:00",
       "alert_sent_at": "2026-12-01T02:43:19+02:00",
-      "telegram_message_id": 473
+      "telegram_message_id": 473,
+      "odds_olbg_latest": 13.0,
+      "odds_olbg_latest_at": "2026-12-01T18:41:23+02:00"
     },
     "441ad2fbf41deb872f72f76e2646a37d3061e18f149d922b68c4b35655677ae7": {
       "id": "441ad2fbf41deb872f72f76e2646a37d3061e18f149d922b68c4b35655677ae7",
@@ -21210,10 +21216,12 @@
       "published_at": null,
       "stake_points": 50.0,
       "alert_status": "sent",
-      "last_seen_at": "2026-12-01T02:43:06+02:00",
+      "last_seen_at": "2026-12-01T18:41:23+02:00",
       "alert_attempt_at": "2026-12-01T02:43:22+02:00",
       "alert_sent_at": "2026-12-01T02:43:24+02:00",
-      "telegram_message_id": 474
+      "telegram_message_id": 474,
+      "odds_olbg_latest": 3.1,
+      "odds_olbg_latest_at": "2026-12-01T18:41:23+02:00"
     },
     "bdfe46e41db4b7c8a1acf6ee4893c372a5976a65b3f18828fad97d85f55b03f5": {
       "id": "bdfe46e41db4b7c8a1acf6ee4893c372a5976a65b3f18828fad97d85f55b03f5",
@@ -21239,20 +21247,22 @@
       "published_at": null,
       "stake_points": 50.0,
       "alert_status": "sent",
-      "last_seen_at": "2026-12-01T02:43:06+02:00",
+      "last_seen_at": "2026-12-01T18:41:23+02:00",
       "alert_attempt_at": "2026-12-01T02:43:26+02:00",
       "alert_sent_at": "2026-12-01T02:43:29+02:00",
-      "telegram_message_id": 475
+      "telegram_message_id": 475,
+      "odds_olbg_latest": 1.8,
+      "odds_olbg_latest_at": "2026-12-01T18:41:23+02:00"
     }
   },
   "sources": {
     "Knottlast": {
-      "checked_at": "2026-12-01T02:42:59+02:00",
+      "checked_at": "2026-12-01T18:41:14+02:00",
       "url": "https://www.olbg.com/tipsters/tips/666034",
       "profile_id": "666034",
       "status": "verified",
       "count": 0,
-      "last_success_at": "2026-12-01T02:43:00+02:00",
+      "last_success_at": "2026-12-01T18:41:14+02:00",
       "all_sports_count": 0,
       "filtered_out": 0,
       "pages": 1,
@@ -21260,51 +21270,48 @@
       "transport": "HTTP"
     },
     "Niffler": {
-      "checked_at": "2026-12-01T02:43:00+02:00",
+      "checked_at": "2026-12-01T18:41:14+02:00",
       "url": "https://www.olbg.com/tipsters/tips/638883",
       "profile_id": "638883",
       "status": "verified",
       "count": 0,
-      "last_success_at": "2026-12-01T02:43:01+02:00",
-      "all_sports_count": 2,
-      "filtered_out": 2,
+      "last_success_at": "2026-12-01T18:41:16+02:00",
+      "all_sports_count": 3,
+      "filtered_out": 3,
       "pages": 1,
       "proof": "embedded current-tip data",
       "transport": "HTTP"
     },
     "dacris69": {
-      "checked_at": "2026-12-01T02:43:01+02:00",
+      "checked_at": "2026-12-01T18:41:16+02:00",
       "url": "https://www.olbg.com/tipsters/tips/480440",
       "profile_id": "480440",
       "status": "verified",
       "count": 0,
-      "last_success_at": "2026-12-01T02:43:02+02:00",
-      "all_sports_count": 4,
-      "filtered_out": 4,
+      "last_success_at": "2026-12-01T18:41:17+02:00",
+      "all_sports_count": 6,
+      "filtered_out": 6,
       "pages": 1,
       "proof": "embedded current-tip data",
       "transport": "HTTP"
     },
     "risto123": {
-      "checked_at": "2026-12-01T02:43:02+02:00",
+      "checked_at": "2026-12-01T18:41:17+02:00",
       "url": "https://www.olbg.com/tipsters/tips/411789",
       "profile_id": "411789",
-      "status": "verified",
-      "count": 0,
+      "status": "unverified",
+      "count": null,
+      "details": "Unverified: Pagination hasMore disagrees with totalPages",
       "last_success_at": "2026-12-01T02:43:04+02:00",
-      "all_sports_count": 20,
-      "filtered_out": 20,
-      "pages": 1,
-      "proof": "embedded current-tip data",
-      "transport": "HTTP"
+      "last_verified_count": 0
     },
     "Geobetting": {
-      "checked_at": "2026-12-01T02:43:04+02:00",
+      "checked_at": "2026-12-01T18:41:20+02:00",
       "url": "https://www.olbg.com/tipsters/tips/420769",
       "profile_id": "420769",
       "status": "verified",
       "count": 0,
-      "last_success_at": "2026-12-01T02:43:04+02:00",
+      "last_success_at": "2026-12-01T18:41:21+02:00",
       "all_sports_count": 0,
       "filtered_out": 0,
       "pages": 1,
@@ -21312,14 +21319,14 @@
       "transport": "HTTP"
     },
     "mojojak": {
-      "checked_at": "2026-12-01T02:43:04+02:00",
+      "checked_at": "2026-12-01T18:41:21+02:00",
       "url": "https://www.olbg.com/tipsters/tips/126921",
       "profile_id": "126921",
       "status": "verified",
       "count": 5,
-      "last_success_at": "2026-12-01T02:43:06+02:00",
-      "all_sports_count": 13,
-      "filtered_out": 8,
+      "last_success_at": "2026-12-01T18:41:23+02:00",
+      "all_sports_count": 11,
+      "filtered_out": 6,
       "pages": 1,
       "proof": "embedded current-tip data",
       "transport": "HTTP"
