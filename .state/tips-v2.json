@@ -23563,8 +23563,10 @@
       "telegram_message_id": 63
     },
     "2026-11": {
-      "status": "sending",
-      "attempt_at": "2026-12-01T18:41:46+02:00"
+      "status": "sent",
+      "attempt_at": "2026-12-01T18:41:46+02:00",
+      "sent_at": "2026-12-01T18:41:48+02:00",
+      "telegram_message_id": 476
     }
   }
 }
