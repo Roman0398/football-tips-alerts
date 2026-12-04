@@ -21724,9 +21724,10 @@
       "handicap_olbg": "1.50",
       "published_at": null,
       "stake_points": 50.0,
-      "alert_status": "sending",
+      "alert_status": "unknown",
       "last_seen_at": "2026-12-04T10:59:59+02:00",
-      "alert_attempt_at": "2026-12-04T11:00:33+02:00"
+      "alert_attempt_at": "2026-12-04T11:00:33+02:00",
+      "alert_error": "Telegram delivery could not be confirmed"
     }
   },
   "sources": {
