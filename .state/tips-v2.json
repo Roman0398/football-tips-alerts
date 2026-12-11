@@ -23732,8 +23732,9 @@
       "published_at": null,
       "stake_points": 25.0,
       "each_way_terms": null,
-      "alert_status": "pending",
-      "last_seen_at": "2026-12-11T09:50:22+02:00"
+      "alert_status": "sending",
+      "last_seen_at": "2026-12-11T09:50:22+02:00",
+      "alert_attempt_at": "2026-12-11T09:50:45+02:00"
     },
     "20aafe677863b466d6ae523c905641e162b4580093aa53657caa9edd3107e636": {
       "id": "20aafe677863b466d6ae523c905641e162b4580093aa53657caa9edd3107e636",
