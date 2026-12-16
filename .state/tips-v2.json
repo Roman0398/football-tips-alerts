@@ -25250,8 +25250,9 @@
       "published_at": null,
       "stake_points": 25.0,
       "each_way_terms": null,
-      "alert_status": "pending",
-      "last_seen_at": "2026-12-16T04:54:40+02:00"
+      "alert_status": "sending",
+      "last_seen_at": "2026-12-16T04:54:40+02:00",
+      "alert_attempt_at": "2026-12-16T04:54:50+02:00"
     }
   },
   "sources": {
