@@ -25591,8 +25591,9 @@
       "handicap_olbg": "",
       "published_at": null,
       "stake_points": 50.0,
-      "alert_status": "pending",
-      "last_seen_at": "2026-12-16T15:55:46+02:00"
+      "alert_status": "sending",
+      "last_seen_at": "2026-12-16T15:55:46+02:00",
+      "alert_attempt_at": "2026-12-16T15:56:22+02:00"
     },
     "e61ff5b811b696b98b14957b171396ccd01874a6582c65769d3239e80935b866": {
       "id": "e61ff5b811b696b98b14957b171396ccd01874a6582c65769d3239e80935b866",
