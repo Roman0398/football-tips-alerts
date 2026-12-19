@@ -27050,9 +27050,11 @@
       "handicap_olbg": "9.50",
       "published_at": null,
       "stake_points": 50.0,
-      "alert_status": "sending",
+      "alert_status": "sent",
       "last_seen_at": "2026-12-19T04:13:35+02:00",
-      "alert_attempt_at": "2026-12-19T04:13:56+02:00"
+      "alert_attempt_at": "2026-12-19T04:13:56+02:00",
+      "alert_sent_at": "2026-12-19T04:13:57+02:00",
+      "telegram_message_id": 601
     }
   },
   "sources": {
@@ -27695,7 +27697,8 @@
     "50edef9356eac001ef19c80ea20e78d1eb563be1e402ce656395ade2fdc150c5",
     "f85cbfbb17faabb9e1040f2374c3d36b0de0cdefbc0a21468bc5aa2a6196b6a8",
     "aad815ace548eb98d82920a84eeec318e8695d9439ddaaf0cc28a8970da5ba7c",
-    "2c02bc1efb2d4a21f2c493c34fa236c457d2ea9fcc5cc8af7fba907f11701fb1"
+    "2c02bc1efb2d4a21f2c493c34fa236c457d2ea9fcc5cc8af7fba907f11701fb1",
+    "fcfbe7f83e781e1a4e1c09139370291312ad0d8646361fd7eb9f9dcdb048ed1d"
   ],
   "schema": 2,
   "result_checks": {
