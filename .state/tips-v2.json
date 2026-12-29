@@ -28937,9 +28937,11 @@
       "published_at": null,
       "stake_points": 25.0,
       "each_way_terms": null,
-      "alert_status": "sending",
+      "alert_status": "sent",
       "last_seen_at": "2026-12-29T13:43:39+02:00",
-      "alert_attempt_at": "2026-12-29T13:43:52+02:00"
+      "alert_attempt_at": "2026-12-29T13:43:52+02:00",
+      "alert_sent_at": "2026-12-29T13:43:55+02:00",
+      "telegram_message_id": 643
     },
     "d180126c939df9b1a0af8d1f484af4c63b8e5f2d64d96ecb02997ca15439c91a": {
       "id": "d180126c939df9b1a0af8d1f484af4c63b8e5f2d64d96ecb02997ca15439c91a",
@@ -29644,7 +29646,8 @@
     "191ac57ff8dfcc6ef33932e5f72875cc05df2290b7edaa4b69c26bd5c85aea0d",
     "f59c82f91251f45f9e0190bdb4cb722b70f7869ad226e9f7a42aefcd7c8a2ce4",
     "cfd777031dba14d001dc879d792e7dae725bcc27e57db0fcce6b8751b4291e57",
-    "b4201d7170f4e2ef3081c1d537e36f3d57aee200e13a23aa7666f2c07569f1dc"
+    "b4201d7170f4e2ef3081c1d537e36f3d57aee200e13a23aa7666f2c07569f1dc",
+    "883418389a4453f57be8e8291f5c31e7616609d9cb494a26501c76552375c69e"
   ],
   "schema": 2,
   "result_checks": {
