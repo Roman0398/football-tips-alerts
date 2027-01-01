@@ -29742,10 +29742,12 @@
       "stake_points": 25.0,
       "each_way_terms": null,
       "alert_status": "sent",
-      "last_seen_at": "2027-01-01T00:30:19+02:00",
+      "last_seen_at": "2027-01-01T05:08:11+02:00",
       "alert_attempt_at": "2027-01-01T00:30:21+02:00",
       "alert_sent_at": "2027-01-01T00:30:23+02:00",
-      "telegram_message_id": 657
+      "telegram_message_id": 657,
+      "odds_olbg_latest": 15.0,
+      "odds_olbg_latest_at": "2027-01-01T05:08:11+02:00"
     },
     "4b907b837a043a7e7c0dbcfe0ece0100e584252ba0308d4d6cf3abc8e77732ed": {
       "id": "4b907b837a043a7e7c0dbcfe0ece0100e584252ba0308d4d6cf3abc8e77732ed",
@@ -29772,10 +29774,12 @@
       "stake_points": 25.0,
       "each_way_terms": null,
       "alert_status": "sent",
-      "last_seen_at": "2027-01-01T00:30:19+02:00",
+      "last_seen_at": "2027-01-01T05:08:11+02:00",
       "alert_attempt_at": "2027-01-01T00:30:25+02:00",
       "alert_sent_at": "2027-01-01T00:30:27+02:00",
-      "telegram_message_id": 658
+      "telegram_message_id": 658,
+      "odds_olbg_latest": 34.0,
+      "odds_olbg_latest_at": "2027-01-01T05:08:11+02:00"
     },
     "58f50681aa2b2ec1974376c8d362e9da0f170c1e773fe9b0fe144fddf0274704": {
       "id": "58f50681aa2b2ec1974376c8d362e9da0f170c1e773fe9b0fe144fddf0274704",
@@ -29802,10 +29806,12 @@
       "stake_points": 25.0,
       "each_way_terms": null,
       "alert_status": "sent",
-      "last_seen_at": "2027-01-01T00:30:19+02:00",
+      "last_seen_at": "2027-01-01T05:08:11+02:00",
       "alert_attempt_at": "2027-01-01T00:30:29+02:00",
       "alert_sent_at": "2027-01-01T00:30:31+02:00",
-      "telegram_message_id": 659
+      "telegram_message_id": 659,
+      "odds_olbg_latest": 12.0,
+      "odds_olbg_latest_at": "2027-01-01T05:08:11+02:00"
     },
     "6d3f1c1df0565f17e43e9aa4824e90de7d117082ff51f6984d1b9a48b899e137": {
       "id": "6d3f1c1df0565f17e43e9aa4824e90de7d117082ff51f6984d1b9a48b899e137",
@@ -29832,10 +29838,12 @@
       "stake_points": 25.0,
       "each_way_terms": null,
       "alert_status": "sent",
-      "last_seen_at": "2027-01-01T00:30:19+02:00",
+      "last_seen_at": "2027-01-01T05:08:11+02:00",
       "alert_attempt_at": "2027-01-01T00:30:33+02:00",
       "alert_sent_at": "2027-01-01T00:30:35+02:00",
-      "telegram_message_id": 660
+      "telegram_message_id": 660,
+      "odds_olbg_latest": 9.0,
+      "odds_olbg_latest_at": "2027-01-01T05:08:11+02:00"
     },
     "f2f214c1e399c016476ef7c85dae8a80dfe14ccbfac199d2475292e785bc5981": {
       "id": "f2f214c1e399c016476ef7c85dae8a80dfe14ccbfac199d2475292e785bc5981",
@@ -29862,28 +29870,57 @@
       "stake_points": 25.0,
       "each_way_terms": null,
       "alert_status": "sent",
-      "last_seen_at": "2027-01-01T00:30:19+02:00",
+      "last_seen_at": "2027-01-01T05:08:11+02:00",
       "alert_attempt_at": "2027-01-01T00:30:37+02:00",
       "alert_sent_at": "2027-01-01T00:30:39+02:00",
-      "telegram_message_id": 661
+      "telegram_message_id": 661,
+      "odds_olbg_latest": 21.0,
+      "odds_olbg_latest_at": "2027-01-01T05:08:11+02:00"
+    },
+    "fa314742d883e415e301b49cb8816438e35b53555f864fe03d791310912af4d9": {
+      "id": "fa314742d883e415e301b49cb8816438e35b53555f864fe03d791310912af4d9",
+      "author": "Knottlast",
+      "sport": "🐎 Перегони",
+      "date": "2027-01-01",
+      "time": "16:00",
+      "event": "Newcastle",
+      "market": "EW",
+      "selection": "Francesi",
+      "odds_olbg": 13.0,
+      "odds_available": null,
+      "first_seen_at": "2027-01-01T05:07:57+02:00",
+      "result": "pending",
+      "source": "https://www.olbg.com/tipsters/tips/666034",
+      "source_tip_id": "296705698",
+      "source_event_id": "207078727",
+      "source_sport_id": 2,
+      "market_olbg": "Daily Racing",
+      "bet_type": "EW",
+      "event_datetime_olbg": "2027-01-01 16:00:00",
+      "handicap_olbg": "",
+      "published_at": null,
+      "stake_points": 25.0,
+      "each_way_terms": null,
+      "alert_status": "pending",
+      "last_seen_at": "2027-01-01T05:08:11+02:00"
     }
   },
   "sources": {
     "Knottlast": {
-      "checked_at": "2027-01-01T00:30:02+02:00",
+      "checked_at": "2027-01-01T05:07:56+02:00",
       "url": "https://www.olbg.com/tipsters/tips/666034",
       "profile_id": "666034",
       "status": "verified",
-      "count": 5,
-      "last_success_at": "2027-01-01T00:30:03+02:00",
-      "all_sports_count": 5,
+      "count": 6,
+      "last_success_at": "2027-01-01T05:07:57+02:00",
+      "all_sports_count": 6,
       "filtered_out": 0,
       "pages": 1,
       "proof": "embedded current-tip data",
       "transport": "HTTP"
     },
     "Niffler": {
-      "checked_at": "2027-01-01T00:30:03+02:00",
+      "checked_at": "2027-01-01T05:07:57+02:00",
       "url": "https://www.olbg.com/tipsters/tips/638883",
       "profile_id": "638883",
       "status": "unverified",
@@ -29893,12 +29930,12 @@
       "last_verified_count": 4
     },
     "dacris69": {
-      "checked_at": "2027-01-01T00:30:14+02:00",
+      "checked_at": "2027-01-01T05:08:07+02:00",
       "url": "https://www.olbg.com/tipsters/tips/480440",
       "profile_id": "480440",
       "status": "verified",
       "count": 0,
-      "last_success_at": "2027-01-01T00:30:15+02:00",
+      "last_success_at": "2027-01-01T05:08:08+02:00",
       "all_sports_count": 7,
       "filtered_out": 7,
       "pages": 1,
@@ -29906,12 +29943,12 @@
       "transport": "HTTP"
     },
     "risto123": {
-      "checked_at": "2027-01-01T00:30:15+02:00",
+      "checked_at": "2027-01-01T05:08:08+02:00",
       "url": "https://www.olbg.com/tipsters/tips/411789",
       "profile_id": "411789",
       "status": "verified",
       "count": 0,
-      "last_success_at": "2027-01-01T00:30:17+02:00",
+      "last_success_at": "2027-01-01T05:08:10+02:00",
       "all_sports_count": 20,
       "filtered_out": 20,
       "pages": 1,
@@ -29919,12 +29956,12 @@
       "transport": "HTTP"
     },
     "Geobetting": {
-      "checked_at": "2027-01-01T00:30:17+02:00",
+      "checked_at": "2027-01-01T05:08:10+02:00",
       "url": "https://www.olbg.com/tipsters/tips/420769",
       "profile_id": "420769",
       "status": "verified",
       "count": 0,
-      "last_success_at": "2027-01-01T00:30:17+02:00",
+      "last_success_at": "2027-01-01T05:08:11+02:00",
       "all_sports_count": 0,
       "filtered_out": 0,
       "pages": 1,
@@ -29932,14 +29969,14 @@
       "transport": "HTTP"
     },
     "mojojak": {
-      "checked_at": "2027-01-01T00:30:17+02:00",
+      "checked_at": "2027-01-01T05:08:11+02:00",
       "url": "https://www.olbg.com/tipsters/tips/126921",
       "profile_id": "126921",
       "status": "verified",
       "count": 0,
-      "last_success_at": "2027-01-01T00:30:19+02:00",
-      "all_sports_count": 3,
-      "filtered_out": 3,
+      "last_success_at": "2027-01-01T05:08:11+02:00",
+      "all_sports_count": 2,
+      "filtered_out": 2,
       "pages": 1,
       "proof": "embedded current-tip data",
       "transport": "HTTP"
